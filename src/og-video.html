@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Aladdin OG</title>
+<style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#FBF7F0;font-family:'Open Sans',sans-serif;color:#1E1A17}
+#c{position:relative;width:1200px;height:630px;overflow:hidden}
+.left{position:absolute;left:72px;top:70px;width:520px}
+.brand{display:flex;align-items:center;gap:12px;will-change:transform,opacity}
+.brand svg{width:66px;height:44px}
+.brand b{font:800 34px/1 'Poppins';letter-spacing:-.03em;display:block}
+.brand span{font:700 12px/1 'Poppins';letter-spacing:.2em;color:#0D6B58;display:block;margin-top:6px}
+.eyebrow{margin-top:52px;font:600 15px/1 'Open Sans';letter-spacing:.12em;text-transform:uppercase;color:#0D6B58;will-change:opacity}
+h1{margin:18px 0 0;font:700 76px/1.02 'Poppins';letter-spacing:-.035em}
+.ln{display:block;overflow:hidden;padding:.2em .14em .12em;margin:-.2em -.14em -.12em}
+.ln>span{display:block;will-change:transform}
+em{font-family:'Newsreader';font-style:italic;font-weight:600;color:#0D6B58;letter-spacing:-.02em;font-size:1.06em}
+.sub{margin-top:22px;font-size:21px;line-height:1.45;color:#3E3730;will-change:opacity,transform}
+.stage{position:absolute;right:56px;top:34px;width:470px;height:500px;border-radius:24px;background:linear-gradient(180deg,#E7EEF0,#F3EBDD 70%);box-shadow:0 1px 2px rgba(30,26,23,.06),0 14px 40px -14px rgba(30,26,23,.3);overflow:hidden;will-change:transform,opacity}
+.stage .house{position:absolute;left:14px;top:14px;width:442px;height:442px}
+.cap{position:absolute;left:0;right:0;bottom:0;height:56px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 20px;font-size:16px;color:#3E3730}
+.cap .n{font:700 13px/1 'Poppins';letter-spacing:.12em;color:#875800}
+.cap b{font-family:'Poppins';color:#1E1A17}
+.ticker{position:absolute;left:0;right:0;bottom:0;height:56px;background:#0B4A3E;color:#fff;overflow:hidden;will-change:opacity}
+.track{position:absolute;top:0;left:0;height:56px;display:flex;align-items:center;white-space:nowrap;font:700 18px/1 'Poppins';letter-spacing:.06em;will-change:transform}
+.track span{padding:0 22px}
+.track i{color:#F2B705;font-style:normal}
+.tabbar{position:absolute;left:72px;bottom:86px;width:430px;height:64px;border-radius:20px;background:#0B4A3E;display:flex;align-items:center;gap:6px;padding:8px;box-sizing:border-box;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);will-change:transform,opacity}
+.tabbar .lg{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}
+.tabbar .lg svg{width:34px;height:24px}
+.tabbar .i{flex:1;text-align:center;color:rgba(255,255,255,.86);font:600 13px/1 'Open Sans'}
+.tabbar .cta{background:#F2B705;color:#1E1A17;font:700 16px/1 'Poppins';padding:16px 18px;border-radius:14px}
+.house .rooms .room{stroke:var(--wc,#12876F);stroke-width:3;stroke-opacity:var(--on,0)}
+.house .rad rect{fill:#B9AFA4;stroke:#7D7268;stroke-width:1.5}
+.house .rad .glowr{fill:#C8432A;opacity:var(--on,0);stroke:none}
+.house .rad path,.house .vent path{stroke:#7D7268;stroke-width:1.5}
+.house .vent rect{fill:#E8E2D8;stroke:#7D7268;stroke-width:1.5}
+.house .pipe{stroke:#A9765A;stroke-width:4.5;stroke-opacity:.85}
+.house .pipe.cold{stroke:#8A9AA0}.house .pipe.hot{stroke:#C27A3E}.house .pipe.gas{stroke:#8F8A70}.house .pipe.ac{stroke:#9AA6AC;stroke-width:3.5}
+.house .aura{fill:var(--wc,#F2B705);opacity:0}
+.house .smk{stroke:#FFC72C;stroke-width:6.5}
+.house .drip,.house .tag{opacity:0}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="lampG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CD5A"/><stop offset=".55" stop-color="#D99A12"/><stop offset="1" stop-color="#A86F05"/></linearGradient></defs>
+<symbol id="lamp" viewBox="0 0 72 44"><path d="M8 24C3 23 0 17 4 14C7 12 11 14 12 18" fill="none" stroke="#A86F05" stroke-width="3"/><path d="M10 28C10 20 22 16 34 17C42 18 48 19 53 16L66 8C67 7 69 9 68 10L58 23C54 30 45 34 34 34C22 34 10 34 10 28Z" fill="url(#lampG)"/><path d="M24 18C25 12 37 12 38 18Z" fill="url(#lampG)"/><circle cx="31" cy="10" r="3" fill="#D99A12"/><path d="M26 34L23 40H45L42 34Z" fill="#A86F05"/></symbol></svg>
+<div id="c">
+  <div class="left">
+    <div class="brand" id="brand"><svg><use href="#lamp"/></svg><div><b>Aladdin</b><span>PLUMBING CORP.</span></div></div>
+    <div class="eyebrow" id="eb">Park Slope, Brooklyn · Since 1976</div>
+    <h1><span class="ln"><span id="l1">Your wish</span></span><span class="ln"><span id="l2">of quality</span></span><span class="ln"><span id="l3">is <em>granted.</em></span></span></h1>
+    <p class="sub" id="sub">Brownstone plumbing &amp; heating from two generations of NYC master plumbers.</p>
+  </div>
+  <div class="stage" id="stage">{{HOUSE}}<div class="cap"><span class="n">WISH 01</span><span><b>Heat.</b> Boiler to every radiator.</span></div></div>
+  <div class="tabbar" id="tb"><div class="lg"><svg><use href="#lamp"/></svg></div><div class="i">Services</div><div class="i">Plans</div><div class="i">Call</div><div class="cta">Book a visit</div></div>
+  <div class="ticker" id="tk"><div class="track" id="track"></div></div>
+</div>
+<script>
+{{WISHJS}}
+var items=['FAMILY-OWNED SINCE 1976','TWO NYC MASTER PLUMBERS','AS SEEN ON THIS OLD HOUSE','STEAM · HOT WATER · RADIANT','(718) 783-4621','PARK SLOPE, BROOKLYN'];
+var tr=document.getElementById('track');var html=items.map(function(s){return '<span>'+s+'</span><i>✦</i>';}).join('');tr.innerHTML=html+html+html;
+var svg=document.querySelector('.house');wishInit(svg);
+function c01(x){return x<0?0:x>1?1:x}
+function spring(x){x=c01(x);return 1-Math.exp(-6.5*x)*Math.cos(9*x);}
+function eo(x){x=c01(x);return 1-Math.pow(1-x,3);}
+function $(i){return document.getElementById(i)}
+var half=null;
+function render(t){
+  if(half===null){half=tr.scrollWidth/3;}
+  var s=spring((t-.15)/1.1);
+  $('stage').style.opacity=c01((t-.1)/.25);
+  $('stage').style.transform='translate3d(0,'+((1-s)*40).toFixed(2)+'px,0) scale('+(.96+.04*s).toFixed(4)+')';
+  var b=eo((t-.5)/.6);$('brand').style.opacity=b;$('brand').style.transform='translate3d(0,'+((1-b)*14).toFixed(2)+'px,0)';
+  $('eb').style.opacity=c01((t-.8)/.25);
+  ['l1','l2','l3'].forEach(function(id,i){var q=eo((t-.9-i*.12)/.7);$(id).style.transform='translate3d(0,'+((1-q)*110).toFixed(2)+'%,0)';});
+  var su=eo((t-1.5)/.6)*(1-c01((t-4.9)/.3));$('sub').style.opacity=su;$('sub').style.transform='translate3d(0,'+((1-su)*16).toFixed(2)+'px,0)';
+  renderWish(svg,'heat',c01((t-1.9)/2.6),t);
+  $('tk').style.opacity=c01((t-1.2)/.25);
+  var px=Math.round(t*60)%Math.round(half);$('track').style.transform='translate3d('+(-px)+'px,0,0)';
+  var tb=spring((t-5.2)/1.0);$('tb').style.opacity=c01((t-5.2)/.25);$('tb').style.transform='translate3d(0,'+((1-tb)*120).toFixed(2)+'px,0)';
+}
+window.render=render;render(0);
+</script></body></html>

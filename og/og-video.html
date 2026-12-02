@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Aladdin OG</title>
+<style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#FBF7F0;font-family:'Open Sans',sans-serif;color:#1E1A17}
+#c{position:relative;width:1200px;height:630px;overflow:hidden}
+.left{position:absolute;left:72px;top:70px;width:520px}
+.brand{display:flex;align-items:center;gap:12px;will-change:transform,opacity}
+.brand svg{width:66px;height:44px}
+.brand b{font:800 34px/1 'Poppins';letter-spacing:-.03em;display:block}
+.brand span{font:700 12px/1 'Poppins';letter-spacing:.2em;color:#0D6B58;display:block;margin-top:6px}
+.eyebrow{margin-top:52px;font:600 15px/1 'Open Sans';letter-spacing:.12em;text-transform:uppercase;color:#0D6B58;will-change:opacity}
+h1{margin:18px 0 0;font:700 76px/1.02 'Poppins';letter-spacing:-.035em}
+.ln{display:block;overflow:hidden;padding:.2em .14em .12em;margin:-.2em -.14em -.12em}
+.ln>span{display:block;will-change:transform}
+em{font-family:'Newsreader';font-style:italic;font-weight:600;color:#0D6B58;letter-spacing:-.02em;font-size:1.06em}
+.sub{margin-top:22px;font-size:21px;line-height:1.45;color:#3E3730;will-change:opacity,transform}
+.stage{position:absolute;right:56px;top:34px;width:470px;height:500px;border-radius:24px;background:linear-gradient(180deg,#E7EEF0,#F3EBDD 70%);box-shadow:0 1px 2px rgba(30,26,23,.06),0 14px 40px -14px rgba(30,26,23,.3);overflow:hidden;will-change:transform,opacity}
+.stage .house{position:absolute;left:14px;top:14px;width:442px;height:442px}
+.cap{position:absolute;left:0;right:0;bottom:0;height:56px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 20px;font-size:16px;color:#3E3730}
+.cap .n{font:700 13px/1 'Poppins';letter-spacing:.12em;color:#875800}
+.cap b{font-family:'Poppins';color:#1E1A17}
+.ticker{position:absolute;left:0;right:0;bottom:0;height:56px;background:#0B4A3E;color:#fff;overflow:hidden;will-change:opacity}
+.track{position:absolute;top:0;left:0;height:56px;display:flex;align-items:center;white-space:nowrap;font:700 18px/1 'Poppins';letter-spacing:.06em;will-change:transform}
+.track span{padding:0 22px}
+.track i{color:#F2B705;font-style:normal}
+.tabbar{position:absolute;left:72px;bottom:86px;width:430px;height:64px;border-radius:20px;background:#0B4A3E;display:flex;align-items:center;gap:6px;padding:8px;box-sizing:border-box;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);will-change:transform,opacity}
+.tabbar .lg{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}
+.tabbar .lg svg{width:34px;height:24px}
+.tabbar .i{flex:1;text-align:center;color:rgba(255,255,255,.86);font:600 13px/1 'Open Sans'}
+.tabbar .cta{background:#F2B705;color:#1E1A17;font:700 16px/1 'Poppins';padding:16px 18px;border-radius:14px}
+.house .rooms .room{stroke:var(--wc,#12876F);stroke-width:3;stroke-opacity:var(--on,0)}
+.house .rad rect{fill:#B9AFA4;stroke:#7D7268;stroke-width:1.5}
+.house .rad .glowr{fill:#C8432A;opacity:var(--on,0);stroke:none}
+.house .rad path,.house .vent path{stroke:#7D7268;stroke-width:1.5}
+.house .vent rect{fill:#E8E2D8;stroke:#7D7268;stroke-width:1.5}
+.house .pipe{stroke:#A9765A;stroke-width:4.5;stroke-opacity:.85}
+.house .pipe.cold{stroke:#8A9AA0}.house .pipe.hot{stroke:#C27A3E}.house .pipe.gas{stroke:#8F8A70}.house .pipe.ac{stroke:#9AA6AC;stroke-width:3.5}
+.house .aura{fill:var(--wc,#F2B705);opacity:0}
+.house .smk{stroke:#FFC72C;stroke-width:6.5}
+.house .drip,.house .tag{opacity:0}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="lampG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CD5A"/><stop offset=".55" stop-color="#D99A12"/><stop offset="1" stop-color="#A86F05"/></linearGradient></defs>
+<symbol id="lamp" viewBox="0 0 72 44"><path d="M8 24C3 23 0 17 4 14C7 12 11 14 12 18" fill="none" stroke="#A86F05" stroke-width="3"/><path d="M10 28C10 20 22 16 34 17C42 18 48 19 53 16L66 8C67 7 69 9 68 10L58 23C54 30 45 34 34 34C22 34 10 34 10 28Z" fill="url(#lampG)"/><path d="M24 18C25 12 37 12 38 18Z" fill="url(#lampG)"/><circle cx="31" cy="10" r="3" fill="#D99A12"/><path d="M26 34L23 40H45L42 34Z" fill="#A86F05"/></symbol></svg>
+<div id="c">
+  <div class="left">
+    <div class="brand" id="brand"><svg><use href="#lamp"/></svg><div><b>Aladdin</b><span>PLUMBING CORP.</span></div></div>
+    <div class="eyebrow" id="eb">Park Slope, Brooklyn · Since 1976</div>
+    <h1><span class="ln"><span id="l1">Your wish</span></span><span class="ln"><span id="l2">of quality</span></span><span class="ln"><span id="l3">is <em>granted.</em></span></span></h1>
+    <p class="sub" id="sub">Brownstone plumbing &amp; heating from two generations of NYC master plumbers.</p>
+  </div>
+  <div class="stage" id="stage"><svg class="house" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="hLampG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CD5A"/><stop offset=".55" stop-color="#D99A12"/><stop offset="1" stop-color="#A86F05"/></linearGradient>
+    <linearGradient id="hStone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A4A35"/><stop offset="1" stop-color="#5E3626"/></linearGradient>
+    <linearGradient id="hCellar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4D8C6"/><stop offset="1" stop-color="#D3C3AC"/></linearGradient>
+    <radialGradient id="hGlow"><stop offset="0" stop-color="#FFC94A" stop-opacity=".9"/><stop offset="1" stop-color="#FFC94A" stop-opacity="0"/></radialGradient>
+    <filter id="hBlur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="hSmokeF" filterUnits="userSpaceOnUse" x="0" y="0" width="600" height="600"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="hBrick" width="24" height="12" patternUnits="userSpaceOnUse"><path d="M0 12H24M0 6H24M12 0V6M0 6V12M24 6V12" stroke="#4E2C1F" stroke-width="1" opacity=".35"/></pattern>
+  </defs>
+
+  <!-- sky ground -->
+  <rect x="0" y="474" width="600" height="126" fill="#CDBBA3"/>
+  <path d="M0 474H600" stroke="#8C7A66" stroke-width="2"/>
+
+  <g class="h-build">
+    <!-- building shell -->
+    <rect x="112" y="96" width="468" height="474" fill="url(#hStone)"/>
+    <rect x="112" y="96" width="468" height="474" fill="url(#hBrick)"/>
+    <!-- cornice -->
+    <path d="M100 70H592V88H100Z" fill="#4A2A1D"/>
+    <path d="M96 62H596V72H96Z" fill="#3B2117"/>
+    <g fill="#3B2117"><rect x="130" y="88" width="10" height="12"/><rect x="230" y="88" width="10" height="12"/><rect x="330" y="88" width="10" height="12"/><rect x="430" y="88" width="10" height="12"/><rect x="540" y="88" width="10" height="12"/></g>
+    <!-- interior rooms (cutaway) -->
+    <g class="rooms">
+      <rect id="r3" class="room" x="124" y="104" width="446" height="92" fill="#F6EEE1"/>
+      <rect id="r2" class="room" x="124" y="204" width="446" height="82" fill="#EEF2EC"/>
+      <rect id="r1" class="room" x="124" y="294" width="446" height="84" fill="#F6EEE1"/>
+      <rect id="r0" class="room" x="124" y="386" width="446" height="80" fill="#F1E9DC"/>
+      <rect id="rc" class="room" x="124" y="474" width="446" height="86" fill="url(#hCellar)"/>
+    </g>
+    <g id="auras"></g>
+    <!-- floor slabs -->
+    <g fill="#8A5A3F"><rect x="124" y="196" width="446" height="8"/><rect x="124" y="286" width="446" height="8"/><rect x="124" y="378" width="446" height="8"/><rect x="124" y="466" width="446" height="8"/><rect x="124" y="560" width="446" height="10"/></g>
+
+    <!-- 3rd floor: bedroom -->
+    <g class="fx">
+      <rect x="140" y="120" width="44" height="62" rx="3" fill="#BFD9DE" stroke="#6B4636" stroke-width="4"/>
+      <path d="M162 120V182M140 151H184" stroke="#6B4636" stroke-width="2"/>
+      <rect x="214" y="172" width="120" height="16" rx="3" fill="#C9B79C"/>
+      <rect x="214" y="160" width="26" height="14" rx="4" fill="#FFFFFF" stroke="#C9B79C"/>
+      <rect x="240" y="166" width="94" height="8" rx="3" fill="#7FA9A0"/>
+      <path d="M214 160V196M334 172V196" stroke="#8C6A52" stroke-width="3"/>
+    </g>
+    <!-- 2nd floor: bath -->
+    <g class="fx">
+      <rect x="140" y="216" width="44" height="58" rx="3" fill="#BFD9DE" stroke="#6B4636" stroke-width="4"/>
+      <path d="M162 216V274" stroke="#6B4636" stroke-width="2"/>
+      <path id="tub" class="fixture" d="M232 260H342C342 276 332 282 318 282H256C242 282 232 276 232 260Z" fill="#FFFFFF" stroke="#5C5048" stroke-width="2.5"/>
+      <path d="M246 282L242 286M328 282L332 286" stroke="#5C5048" stroke-width="3" stroke-linecap="round"/>
+      <path d="M344 260V250H352" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"/>
+      <g id="drip-tub" class="drip"><path d="M338 262c0 3 -2 5 -4 5s-4-2-4-5 4-8 4-8 4 5 4 8z" fill="#3AA7C9"/></g>
+      <rect x="374" y="244" width="28" height="6" rx="2" fill="#FFFFFF" stroke="#5C5048" stroke-width="2"/>
+      <path d="M388 250V286" stroke="#5C5048" stroke-width="3"/>
+    </g>
+    <!-- parlor: arched window, sofa -->
+    <g class="fx">
+      <path d="M140 372V318C140 302 184 302 184 318V372Z" fill="#BFD9DE" stroke="#6B4636" stroke-width="4"/>
+      <path d="M162 306V372" stroke="#6B4636" stroke-width="2"/>
+      <rect x="214" y="352" width="118" height="20" rx="6" fill="#B5543A"/>
+      <rect x="220" y="340" width="106" height="16" rx="6" fill="#C8674B"/>
+      <path d="M222 372V378M324 372V378" stroke="#5C3A2A" stroke-width="3"/>
+      <path d="M300 294V304" stroke="#9A7B2F" stroke-width="2"/>
+      <circle cx="300" cy="310" r="7" fill="#F2C85B"/>
+    </g>
+    <!-- garden: kitchen -->
+    <g class="fx">
+      <rect x="140" y="398" width="44" height="54" rx="3" fill="#BFD9DE" stroke="#6B4636" stroke-width="4"/>
+      <path d="M162 398V452" stroke="#6B4636" stroke-width="2"/>
+      <rect x="204" y="440" width="140" height="26" fill="#2F6B5E"/>
+      <rect x="200" y="436" width="148" height="6" rx="2" fill="#E9E1D3"/>
+      <rect id="sink" class="fixture" x="282" y="436" width="34" height="8" rx="2" fill="#CFD8DA" stroke="#5C5048" stroke-width="1.5"/>
+      <path d="M314 436V428H304" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"/>
+      <g id="drip-sink" class="drip"><path d="M305 432c0 3 -2 5 -4 5s-4-2-4-5 4-8 4-8 4 5 4 8z" fill="#3AA7C9"/></g>
+      <g fill="#E9E1D3"><rect x="208" y="404" width="34" height="24" rx="2"/><rect x="248" y="404" width="34" height="24" rx="2"/></g>
+    </g>
+
+    <!-- radiators -->
+    <g id="rad3" class="rad fixture"><rect x="430" y="168" width="40" height="27" rx="4"/><path d="M438 172V191M446 172V191M454 172V191M462 172V191"/></g>
+    <g id="rad2" class="rad fixture"><rect x="430" y="258" width="40" height="27" rx="4"/><path d="M438 262V281M446 262V281M454 262V281M462 262V281"/></g>
+    <g id="rad1" class="rad fixture"><rect x="430" y="350" width="40" height="27" rx="4"/><path d="M438 354V373M446 354V373M454 354V373M462 354V373"/></g>
+
+    <!-- ceiling vents (cooling) -->
+    <g id="vent3" class="vent fixture"><rect x="372" y="106" width="34" height="8" rx="2"/><path d="M378 114V118M386 114V118M394 114V118M402 114V118"/></g>
+    <g id="vent2" class="vent fixture"><rect x="372" y="206" width="34" height="8" rx="2"/><path d="M378 214V218M386 214V218M394 214V218M402 214V218"/></g>
+    <!-- roof condenser -->
+    <g id="condenser" class="fixture"><rect x="440" y="34" width="62" height="28" rx="3" fill="#D7DDE0" stroke="#5C6870" stroke-width="2"/><circle cx="471" cy="48" r="10" fill="#B9C3C8" stroke="#5C6870" stroke-width="1.5"/><g class="fan"><path d="M471 40V56M463 48H479" stroke="#5C6870" stroke-width="2.5" stroke-linecap="round"/></g></g>
+
+    <!-- cellar: lamp, boiler, water heater, meters -->
+    <g id="boiler" class="fixture"><rect x="224" y="486" width="72" height="74" rx="4" fill="#2F6B8A" stroke="#1F4A60" stroke-width="2"/><rect x="236" y="528" width="22" height="16" rx="2" fill="#1B2E38"/><path id="flame" d="M247 542c-6 0-7-6-4-10 1 3 3 3 3 0 0-3 2-5 4-6-1 4 4 6 4 11 0 3-3 5-7 5z" fill="#FF8A2A"/><circle cx="282" cy="500" r="5" fill="#E9E1D3"/></g>
+    <g id="heater" class="fixture"><rect x="310" y="490" width="40" height="70" rx="18" fill="#D9D2C6" stroke="#8C8072" stroke-width="2"/><rect x="318" y="520" width="24" height="10" rx="2" fill="#E09900"/></g>
+    <g id="gasmeter" class="fixture"><rect x="380" y="504" width="26" height="28" rx="3" fill="#E9D27A" stroke="#8C7A2F" stroke-width="2"/><circle cx="393" cy="516" r="6" fill="#FFF7D6" stroke="#8C7A2F"/><g id="tag" class="tag"><path d="M408 506l18 4-4 14-18-4z" fill="#FFFFFF" stroke="#12876F" stroke-width="2"/><path d="M412 514l3 3 6-6" fill="none" stroke="#12876F" stroke-width="2" stroke-linecap="round"/></g></g>
+    <g fill="#5C5048"><rect x="534" y="538" width="20" height="16" rx="3"/></g>
+
+    <!-- copper pipe network -->
+    <g class="pipes" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path id="p-supply" class="pipe" d="M262 486V476H500"/>
+      <path id="p-riser" class="pipe" d="M500 476V182"/>
+      <path id="p-b1" class="pipe" d="M500 362H470"/>
+      <path id="p-b2" class="pipe" d="M500 272H470"/>
+      <path id="p-b3" class="pipe" d="M500 182H470"/>
+      <path id="p-cold" class="pipe cold" d="M556 546H516V262"/>
+      <path id="p-tub" class="pipe cold" d="M516 262H346"/>
+      <path id="p-kit" class="pipe cold" d="M516 428H316"/>
+      <path id="p-hot" class="pipe hot" d="M330 490V482H530V252"/>
+      <path id="p-hottub" class="pipe hot" d="M530 252H352"/>
+      <path id="p-gas" class="pipe gas" d="M393 504V496H262"/>
+      <path id="p-ac" class="pipe ac" d="M490 62V80H562V110H406"/>
+      <path id="p-ac2" class="pipe ac" d="M562 110V210H406"/>
+    </g>
+
+    <!-- the lamp (wish source) -->
+    <g id="hlamp" transform="translate(140 516)">
+      <ellipse cx="34" cy="40" rx="30" ry="4" fill="#000" opacity=".12"/>
+      <path d="M8 22C3 21 0 15 4 12C7 10 11 12 12 16" fill="none" stroke="#A86F05" stroke-width="3"/>
+      <path d="M10 26C10 18 22 14 34 15C42 16 48 17 53 14L66 6C67 5 69 7 68 8L58 21C54 28 45 32 34 32C22 32 10 32 10 26Z" fill="url(#hLampG)"/>
+      <path d="M24 16C25 10 37 10 38 16Z" fill="url(#hLampG)"/>
+      <circle cx="31" cy="8" r="3" fill="#D99A12"/>
+      <path d="M26 32L23 38H45L42 32Z" fill="#A86F05"/>
+    </g>
+    <circle id="spark" cx="208" cy="522" r="14" fill="url(#hGlow)" opacity="0"/>
+  </g>
+
+  <!-- stoop + railing (outside left) -->
+  <g class="stoop">
+    <path d="M18 474H112V378H96V390H84V402H72V414H60V426H48V438H36V450H24V462H18Z" fill="#6E412E"/>
+    <path d="M14 470L100 382" stroke="#1E1A17" stroke-width="3"/>
+    <path d="M14 470V440M40 444V414M66 418V388M92 392V366" stroke="#1E1A17" stroke-width="2"/>
+    <path d="M14 440L92 366" stroke="#1E1A17" stroke-width="2"/>
+    <rect x="100" y="306" width="12" height="72" fill="#3B2117"/>
+  </g>
+
+  <!-- wish smoke overlay (paths generated by JS) -->
+  <g id="smoke" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
+</svg>
+<div class="cap"><span class="n">WISH 01</span><span><b>Heat.</b> Boiler to every radiator.</span></div></div>
+  <div class="tabbar" id="tb"><div class="lg"><svg><use href="#lamp"/></svg></div><div class="i">Services</div><div class="i">Plans</div><div class="i">Call</div><div class="cta">Book a visit</div></div>
+  <div class="ticker" id="tk"><div class="track" id="track"></div></div>
+</div>
+<script>
+/* Wish engine: shared by the page and the OG video. renderWish(key, p) is deterministic (p 0..1). */
+var WISHES = {
+  heat:  {color:'#E2552B', lead:'M208 522C224 508 240 498 262 486', segs:['p-supply','p-riser',['p-b1','p-b2','p-b3']], fx:['boiler','rad1','rad2','rad3'], rads:true, flame:true,
+          cap:'<b>Heat.</b> From the boiler, up the riser, to every radiator — floor by floor.'},
+  hot:   {color:'#E09900', lead:'M208 522C250 504 300 500 330 490', segs:['p-hot','p-hottub'], fx:['heater','tub'], flame:false,
+          cap:'<b>Hot water.</b> From the water heater to the tub on the second floor.'},
+  leak:  {color:'#1E9CC0', lead:'M208 522C300 566 470 566 556 546', segs:['p-cold',['p-tub','p-kit']], fx:['tub','sink'], drips:true,
+          cap:'<b>A leak.</b> Traced from the water main to the fixture — then fixed.'},
+  reno:  {color:'#12876F', lead:'M208 522C224 508 240 498 262 486', segs:[['p-supply','p-gas'],['p-riser','p-cold','p-hot'],['p-b1','p-b2','p-b3','p-tub','p-kit','p-hottub']], fx:[], rooms:true, flame:true,
+          cap:'<b>A renovation.</b> Every line in the house, re-piped and done right.'},
+  cool:  {color:'#2B8FD6', lead:'M208 522C250 430 560 330 490 62', segs:['p-ac','p-ac2'], fx:['condenser','vent3','vent2'], fan:true,
+          cap:'<b>Cool air.</b> Central air from the roof to the upper floors.'},
+  owner: {color:'#12876F', lead:'M208 522C300 548 360 528 393 504', segs:['p-gas'], fx:['gasmeter','boiler'], tag:true,
+          cap:'<b>Building checks.</b> Gas piping inspections, backflow tests, boiler filings.'}
+};
+var AURA = {rad1:[450,363,30],rad2:[450,271,30],rad3:[450,181,30],tub:[287,270,46],sink:[299,440,30],boiler:[260,523,46],heater:[330,525,34],condenser:[471,48,40],vent3:[389,116,26],vent2:[389,216,26],gasmeter:[393,518,30]};
+
+function wishInit(svg){
+  var NS='http://www.w3.org/2000/svg', smoke=svg.querySelector('#smoke'), auras=svg.querySelector('#auras');
+  Object.keys(AURA).forEach(function(k){var a=AURA[k],c=document.createElementNS(NS,'circle');c.setAttribute('cx',a[0]);c.setAttribute('cy',a[1]);c.setAttribute('r',a[2]);c.setAttribute('class','aura');c.setAttribute('data-for',k);c.setAttribute('filter','url(#hBlur)');auras.appendChild(c);});
+  ['rad1','rad2','rad3'].forEach(function(id){var g=svg.querySelector('#'+id),r=g.querySelector('rect').cloneNode();r.setAttribute('class','glowr');g.insertBefore(r,g.querySelector('path'));});
+  Object.keys(WISHES).forEach(function(key){
+    var w=WISHES[key], g=document.createElementNS(NS,'g'); g.setAttribute('data-w',key); g.setAttribute('class','wishg'); g.style.display='none';
+    var steps=[[w.lead]].concat(w.segs.map(function(s){return [].concat(s);}));
+    w._steps=steps.map(function(ids,si){return ids.map(function(id){
+      var p=document.createElementNS(NS,'path'); p.setAttribute('d', si===0?id:svg.querySelector('#'+id).getAttribute('d'));
+      p.setAttribute('class','smk'); p.setAttribute('filter','url(#hSmokeF)'); g.appendChild(p);
+      var L=p.getTotalLength(); p.style.strokeDasharray=L+' '+(L+2); p.style.strokeDashoffset=L; p._L=L; return p;});});
+    smoke.appendChild(g);
+  });
+}
+function clamp01(x){return x<0?0:x>1?1:x;}
+function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;}
+function renderWish(svg,key,p,t){
+  var w=WISHES[key]; if(!w) return;
+  svg.style.setProperty('--wc',w.color);
+  svg.querySelectorAll('.wishg').forEach(function(g){g.style.display=g.getAttribute('data-w')===key?'':'none';});
+  var n=w._steps.length, travel=.78; // first 78% = smoke travel, rest = glow settle
+  w._steps.forEach(function(paths,i){var a=i/n*travel,b=(i+1)/n*travel,q=ease(clamp01((p-a)/(b-a)));paths.forEach(function(pp){pp.style.strokeDashoffset=(pp._L*(1-q)).toFixed(2);});});
+  var on=clamp01((p-.62)/.3);
+  svg.querySelectorAll('.aura').forEach(function(c){c.style.opacity=(w.fx.indexOf(c.getAttribute('data-for'))>-1?on*.55:0).toFixed(3);});
+  ['rad1','rad2','rad3'].forEach(function(id){svg.querySelector('#'+id).style.setProperty('--on',w.rads?on.toFixed(3):0);});
+  var fl=svg.querySelector('#flame'); fl.style.opacity=w.flame?(.25+.75*on).toFixed(3):.25;
+  svg.querySelectorAll('.drip').forEach(function(d){d.style.opacity=w.drips?(1-clamp01((p-.7)/.2)).toFixed(3):0;});
+  svg.querySelector('#tag').style.opacity=w.tag?on.toFixed(3):0;
+  svg.querySelector('.rooms').style.setProperty('--on',w.rooms?on.toFixed(3):0);
+  var fan=svg.querySelector('.fan'); if(t!=null){fan.setAttribute('transform','rotate('+((w.fan?on:0)*t*540%360).toFixed(1)+' 471 48)');}
+  svg.classList.toggle('fanning',!!w.fan&&on>.5);
+}
+
+var items=['FAMILY-OWNED SINCE 1976','TWO NYC MASTER PLUMBERS','AS SEEN ON THIS OLD HOUSE','STEAM · HOT WATER · RADIANT','(718) 783-4621','PARK SLOPE, BROOKLYN'];
+var tr=document.getElementById('track');var html=items.map(function(s){return '<span>'+s+'</span><i>✦</i>';}).join('');tr.innerHTML=html+html+html;
+var svg=document.querySelector('.house');wishInit(svg);
+function c01(x){return x<0?0:x>1?1:x}
+function spring(x){x=c01(x);return 1-Math.exp(-6.5*x)*Math.cos(9*x);}
+function eo(x){x=c01(x);return 1-Math.pow(1-x,3);}
+function $(i){return document.getElementById(i)}
+var half=null;
+function render(t){
+  if(half===null){half=tr.scrollWidth/3;}
+  var s=spring((t-.15)/1.1);
+  $('stage').style.opacity=c01((t-.1)/.25);
+  $('stage').style.transform='translate3d(0,'+((1-s)*40).toFixed(2)+'px,0) scale('+(.96+.04*s).toFixed(4)+')';
+  var b=eo((t-.5)/.6);$('brand').style.opacity=b;$('brand').style.transform='translate3d(0,'+((1-b)*14).toFixed(2)+'px,0)';
+  $('eb').style.opacity=c01((t-.8)/.25);
+  ['l1','l2','l3'].forEach(function(id,i){var q=eo((t-.9-i*.12)/.7);$(id).style.transform='translate3d(0,'+((1-q)*110).toFixed(2)+'%,0)';});
+  var su=eo((t-1.5)/.6)*(1-c01((t-4.9)/.3));$('sub').style.opacity=su;$('sub').style.transform='translate3d(0,'+((1-su)*16).toFixed(2)+'px,0)';
+  renderWish(svg,'heat',c01((t-1.9)/2.6),t);
+  $('tk').style.opacity=c01((t-1.2)/.25);
+  var px=Math.round(t*60)%Math.round(half);$('track').style.transform='translate3d('+(-px)+'px,0,0)';
+  var tb=spring((t-5.2)/1.0);$('tb').style.opacity=c01((t-5.2)/.25);$('tb').style.transform='translate3d(0,'+((1-tb)*120).toFixed(2)+'px,0)';
+}
+window.render=render;render(0);
+</script></body></html>
