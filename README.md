@@ -4,7 +4,7 @@
 
 <sub>Social preview video, 1200×630 at 60 fps. Click for the full-quality mp4.</sub>
 
-**Live:** {{SITE}}/
+**Live:** https://aladdin-plumbing-corp.vercel.app/
 
 A single-file concept homepage for **aladdinplumbingcorp.com**, the website of Aladdin Plumbing Corp., a family-owned plumbing, heating and cooling company in Park Slope, Brooklyn, founded in 1976 by Gerald “Jerry” Gitli and run by his sons Randy and Erik ((718) 783-4621). Replaces the current WordPress/Divi site.
 
@@ -68,4 +68,4 @@ A single-file concept homepage for **aladdinplumbingcorp.com**, the website of A
 
 ## Social preview & metadata
 
-`og:url`, canonical, `og:image`, `og:video` and JSON-LD point at **{{SITE}}/** so link previews show the video. At launch, find-and-replace `{{SITE}}` with `https://www.aladdinplumbingcorp.com` (or rebuild with `python3 src/build.py https://www.aladdinplumbingcorp.com`) and re-scrape in the Facebook Sharing Debugger.
+`og:url`, canonical, `og:image`, `og:video` and JSON-LD point at **https://aladdin-plumbing-corp.vercel.app/** so link previews show the video. At launch, find-and-replace `https://aladdin-plumbing-corp.vercel.app` with `https://www.aladdinplumbingcorp.com` (or rebuild with `python3 src/build.py https://www.aladdinplumbingcorp.com`) and re-scrape in the Facebook Sharing Debugger.
